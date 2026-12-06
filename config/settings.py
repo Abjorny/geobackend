@@ -119,3 +119,5 @@ MAILERS = {
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+DATA_UPLOAD_MAX_MEMORY_SIZE = 200 * 1024 * 1024  # 20 МБ
+FILE_UPLOAD_MAX_MEMORY_SIZE = 200 * 1024 * 1024  # 20 МБ
